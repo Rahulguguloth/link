@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phishing Red Flags Training</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">SR</div>
+        <div class="brand-text">
+          <div class="brand-title">Security Ready</div>
+          <div class="brand-subtitle">Phishing Red Flags Training (Demo)</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#lesson">Lesson</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+
+      <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">
+        <span class="btn-icon" aria-hidden="true">◐</span>
+        <span class="btn-text">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Spot phishing signals before you click.</h1>
+          <p class="lead">
+            This page is for <strong>cybersecurity awareness and training</strong>. It analyzes a hypothetical scam scenario
+            and highlights common red flags.
+          </p>
+          <div class="callouts" role="note" aria-label="Training disclaimer">
+            <div class="callout">
+              <div class="callout-title">Training-only</div>
+              <div class="callout-body">All brands/domains here are examples. Do not use this content for real-world phishing.</div>
+            </div>
+            <div class="callout">
+              <div class="callout-title">Safe examples</div>
+              <div class="callout-body">No working login pages. Any "URLs" are shown as text and are not meant to be used.</div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#lesson">Start the lesson</a>
+            <a class="btn btn-secondary" href="#quiz">Take the quiz</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Example message analysis card">
+          <div class="hero-card-header">
+            <div class="pill">Example scenario</div>
+            <div class="hero-card-title">"NexusCloud Security Team" (fictional)</div>
+          </div>
+          <div class="hero-card-body">
+            <div class="kv">
+              <div class="k">From</div>
+              <div class="v"><code>security-noreply@nexuscloud-verify.net</code></div>
+            </div>
+            <div class="kv">
+              <div class="k">Claim</div>
+              <div class="v">Urgent account verification / "unauthorized access" alert</div>
+            </div>
+            <div class="kv">
+              <div class="k">Goal</div>
+              <div class="v">Trick you into entering credentials on a look-alike portal</div>
+            </div>
+            <div class="divider"></div>
+            <div class="muted">
+              Use the lesson below to identify what’s wrong with this message.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lesson" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Lesson: Hidden red flags</h2>
+          <p class="muted">These are common patterns attackers use to look legitimate and rush victims into mistakes.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>1) Fake identity & spoofed brand</h3>
+            <p>
+              The sender claims to be <strong>“NexusCloud Security Team”</strong>, but the brand is fictional and unverifiable.
+              Attackers often invent cloud/SaaS-style names to appear legitimate.
+            </p>
+            <div class="snippet" aria-label="What to check">
+              <div class="snippet-title">What to check</div>
+              <ul>
+                <li>Is the organization real and independently verifiable?</li>
+                <li>Does the message match prior communications you’ve received?</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>2) Suspicious sender email</h3>
+            <p>
+              Example sender address shown as text:
+              <code>security-noreply@nexuscloud-verify.net</code>
+            </p>
+            <p>
+              Look-alike domains often mimic a legitimate name but use a different, attacker-controlled domain.
+            </p>
+            <div class="snippet">
+              <div class="snippet-title">Why it’s risky</div>
+              <ul>
+                <li>Domain spoofing / impersonation attempts</li>
+                <li>“Security” wording used to create urgency and authority</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>3) Malicious URL structure</h3>
+            <p>
+              Example URL shown as text:
+            </p>
+            <pre class="mono" aria-label="Example URL text"><code>https://nexuscloud.security-portal-auth.com/login-verification</code></pre>
+            <div class="snippet">
+              <div class="snippet-title">Critical faults</div>
+              <ul>
+                <li>Brand name appears only as a <strong>subdomain</strong></li>
+                <li>Main domain is <code>security-portal-auth.com</code> (not the brand)</li>
+                <li>Designed to fool quick visual checks</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>4) Psychological manipulation (social engineering)</h3>
+            <p>
+              Fear-based language like “unauthorized access”, “permanent deactivation”, or “4 hours remaining” is designed
+              to force panic-driven clicks.
+            </p>
+            <div class="snippet">
+              <div class="snippet-title">Safer response</div>
+              <ul>
+                <li>Pause and verify via the official app/site (typed manually)</li>
+                <li>Use known support channels, not message-provided links</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>5) Fake trust indicators</h3>
+            <p>
+              Attackers add credibility theatre such as “Cyber-Defense Division”, “Verified by GlobalTrust Security Systems”,
+              or random “Reference IDs” that can’t be verified.
+            </p>
+            <div class="snippet">
+              <div class="snippet-title">Reality check</div>
+              <ul>
+                <li>Badges in emails/SMS aren’t proof</li>
+                <li>Verify through official portals and known domains</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>6) Generic greeting</h3>
+            <p>
+              “Dear User” (instead of your name) is common in mass phishing campaigns.
+            </p>
+            <div class="snippet">
+              <div class="snippet-title">Note</div>
+              <ul>
+                <li>Some legitimate notices can be generic—use multiple signals, not just one.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Checklist: Would you trust this message?</h2>
+          <p class="muted">Tick what you notice. The score is just a guide; the goal is to build habits.</p>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <form id="checklistForm">
+              <fieldset class="fieldset">
+                <legend>Red flags</legend>
+
+                <label class="check"><input type="checkbox" name="rf" value="brand" /> Fictional or unverifiable brand name</label>
+                <label class="check"><input type="checkbox" name="rf" value="sender" /> Look-alike sender domain / strange email address</label>
+                <label class="check"><input type="checkbox" name="rf" value="url" /> Brand name appears only as a subdomain in the URL</label>
+                <label class="check"><input type="checkbox" name="rf" value="urgency" /> Urgency/threats (“locked”, “deactivated”, short deadline)</label>
+                <label class="check"><input type="checkbox" name="rf" value="trust" /> Fake trust signals (badges, unverifiable “verified by” claims)</label>
+                <label class="check"><input type="checkbox" name="rf" value="generic" /> Generic greeting (“Dear user”)</label>
+                <label class="check"><input type="checkbox" name="rf" value="cred" /> Request to enter credentials / OTP / password</label>
+              </fieldset>
+
+              <div class="actions">
+                <button class="btn btn-primary" type="submit">Score checklist</button>
+                <button class="btn btn-ghost" type="button" id="resetChecklist">Reset</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card" aria-live="polite">
+            <h3>Your result</h3>
+            <div id="checklistResult" class="result">
+              <div class="result-score">Score: <span id="score">0</span>/7</div>
+              <div id="verdict" class="result-verdict muted">Select items and click “Score checklist”.</div>
+              <div class="divider"></div>
+              <div class="muted">
+                Recommended safe action: <strong>don’t click</strong>. Independently navigate to the service using a known domain
+                or your organization’s password manager bookmarks.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Quick quiz</h2>
+          <p class="muted">Answer based on the lesson above.</p>
+        </div>
+
+        <div class="card">
+          <form id="quizForm">
+            <div class="q">
+              <div class="q-title">1) In the URL <code>https://nexuscloud.security-portal-auth.com/login-verification</code>, what’s the registrable domain likely to be?</div>
+              <label class="radio"><input type="radio" name="q1" value="a" /> <code>nexuscloud.security-portal-auth.com</code></label>
+              <label class="radio"><input type="radio" name="q1" value="b" /> <code>security-portal-auth.com</code></label>
+              <label class="radio"><input type="radio" name="q1" value="c" /> <code>nexuscloud.com</code></label>
+            </div>
+
+            <div class="q">
+              <div class="q-title">2) Which tactic is primarily being used by “4 hours remaining” + “permanent deactivation”?</div>
+              <label class="radio"><input type="radio" name="q2" value="a" /> Social engineering via urgency/fear</label>
+              <label class="radio"><input type="radio" name="q2" value="b" /> Fileless malware execution</label>
+              <label class="radio"><input type="radio" name="q2" value="c" /> DNSSEC validation</label>
+            </div>
+
+            <div class="q">
+              <div class="q-title">3) What is the safest way to verify an alert like this?</div>
+              <label class="radio"><input type="radio" name="q3" value="a" /> Click the provided link but don’t type your password</label>
+              <label class="radio"><input type="radio" name="q3" value="b" /> Reply to the email asking if it’s real</label>
+              <label class="radio"><input type="radio" name="q3" value="c" /> Open the official app/site using a known domain and check notifications</label>
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary" type="submit">Submit quiz</button>
+              <button class="btn btn-ghost" type="button" id="resetQuiz">Reset</button>
+            </div>
+          </form>
+
+          <div class="divider"></div>
+          <div id="quizResult" class="muted" aria-live="polite">Answer the questions, then submit.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="footer-title">Security Ready</div>
+          <div class="muted">Educational content for security awareness & internal testing.</div>
+        </div>
+        <div class="muted">Built as a static page (no tracking, no credential collection).</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
